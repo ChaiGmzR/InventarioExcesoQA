@@ -226,6 +226,8 @@ class ShippingService {
     required int quantity,
     required String scannedBy,
     required String returnType,
+    String? registeredById,
+    String? registeredByUsername,
     String? rawCode,
     String? remarks,
   }) async {
@@ -238,6 +240,8 @@ class ShippingService {
         'quantity': 1,
         'notes': remarks,
         'registeredBy': scannedBy,
+        'registeredById': registeredById,
+        'registeredByUsername': registeredByUsername,
         'scannedAt': DateTime.now().toIso8601String(),
       },
     );

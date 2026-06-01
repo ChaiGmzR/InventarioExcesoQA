@@ -114,6 +114,8 @@ class _ReturnScanFormState extends State<ReturnScanForm> {
       final result = await OptimisticUpdateService.registerReturnOptimistic(
         boxId: rawCode,
         scannedBy: operatorName,
+        scannedByUserId: user?.id,
+        scannedByUsername: user?.username,
         returnType: 'Exceso QA',
         partNumber: partNumber,
         quantity: quantity,
