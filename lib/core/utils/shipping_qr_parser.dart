@@ -44,6 +44,11 @@ abstract final class ShippingQrParser {
     caseSensitive: false,
   );
 
+  static final RegExp _embeddedLgPartNumberFormat = RegExp(
+    r'([A-Z]{3}\d{8})',
+    caseSensitive: false,
+  );
+
   static final RegExp _directPartNumberFormat = RegExp(
     r'\b(EBR[A-Z0-9]+)\b',
     caseSensitive: false,
@@ -109,6 +114,15 @@ abstract final class ShippingQrParser {
       return ShippingQrData(
         rawValue: normalizedValue,
         partNumber: embeddedEbrPartNumberMatch.group(1)!.toUpperCase(),
+      );
+    }
+
+    final embeddedLgPartNumberMatch =
+        _embeddedLgPartNumberFormat.firstMatch(normalizedValue);
+    if (embeddedLgPartNumberMatch != null) {
+      return ShippingQrData(
+        rawValue: normalizedValue,
+        partNumber: embeddedLgPartNumberMatch.group(1)!.toUpperCase(),
       );
     }
 

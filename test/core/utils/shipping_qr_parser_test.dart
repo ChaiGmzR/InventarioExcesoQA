@@ -59,6 +59,16 @@ void main() {
       expect(parsed.quantity, isNull);
     });
 
+    test('extrae numero de parte ACQ desde codigo largo de pieza', () {
+      const rawValue = 'ACQ30372850922602190026';
+
+      final parsed = ShippingQrParser.parse(rawValue);
+
+      expect(parsed, isNotNull);
+      expect(parsed!.partNumber, 'ACQ30372850');
+      expect(parsed.quantity, isNull);
+    });
+
     test('extrae numero de parte embebido en codigo delimitado con ñ', () {
       const rawValue = "I20240110'0052'00608ñMAINñEBR80757421ñ1ñ";
 
