@@ -16,16 +16,25 @@ abstract class ApiConfig {
   /// - `production`: backend local en Windows Server
   static const ApiEnvironment environment = ApiEnvironment.production;
 
+  /// Origen del backend MES en el Windows Server.
+  ///
+  /// Puede cambiarse al compilar con
+  /// `--dart-define=MES_API_ORIGIN=http://servidor:puerto`.
+  static const String _serverBaseOrigin = String.fromEnvironment(
+    'MES_API_ORIGIN',
+    defaultValue: 'http://192.168.1.10:5000',
+  );
+
   /// URL local para Android Emulator.
   static const String _localEmulatorBaseUrl =
       'http://10.0.2.2:5000/api/shipping';
 
   /// URL local para dispositivo físico en la LAN.
   /// Servidor local MES en Windows Server.
-  static const String _localLanBaseUrl = 'http://192.168.1.10/api/shipping';
+  static const String _localLanBaseUrl = '$_serverBaseOrigin/api/shipping';
 
   /// URL del backend MES en servidor local.
-  static const String _productionBaseUrl = 'http://192.168.1.10/api/shipping';
+  static const String _productionBaseUrl = '$_serverBaseOrigin/api/shipping';
 
   static String get baseUrl {
     switch (environment) {

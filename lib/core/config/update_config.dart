@@ -7,7 +7,7 @@ class UpdateConfig {
   static const String repoName = 'InventarioExcesoQA';
 
   /// Version actual de la aplicacion (debe coincidir con pubspec.yaml)
-  static const String currentVersion = '0.0.1';
+  static const String currentVersion = '0.0.2';
 
   /// URL de la API de GitHub para obtener el ultimo release
   static String get latestReleaseUrl =>
