@@ -22,7 +22,7 @@ abstract class ApiConfig {
   /// `--dart-define=MES_API_ORIGIN=http://servidor:puerto`.
   static const String _serverBaseOrigin = String.fromEnvironment(
     'MES_API_ORIGIN',
-    defaultValue: 'http://192.168.1.10:5000',
+    defaultValue: 'http://192.168.1.10:81',
   );
 
   /// URL local para Android Emulator.

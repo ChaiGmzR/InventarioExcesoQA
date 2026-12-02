@@ -2,7 +2,7 @@
 abstract class AppConstants {
   static const String appName = 'Inventario Exceso QA';
   static const String appVersion =
-      '0.0.2'; // Debe coincidir con UpdateConfig.currentVersion
+      '0.0.3'; // Debe coincidir con UpdateConfig.currentVersion
   static const String appDescription =
       'Registro pieza por pieza del inventario de exceso gestionado por QA';
 

@@ -56,7 +56,7 @@ static const ApiEnvironment environment = ApiEnvironment.production;
 La URL base actual es:
 
 ```text
-http://192.168.1.10:5000/api/shipping
+http://192.168.1.10:81/api/shipping
 ```
 
 ## Validacion previa

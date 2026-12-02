@@ -21,12 +21,12 @@ App movil Flutter para registrar pieza por pieza el inventario de exceso gestion
 
 ## Endpoints backend
 
-Base URL predeterminada de la app: `http://192.168.1.10:5000/api/shipping`
+Base URL predeterminada de la app: `http://192.168.1.10:81/api/shipping`
 
 El origen del backend puede cambiarse sin editar el codigo:
 
 ```powershell
-flutter build apk --dart-define=MES_API_ORIGIN=http://192.168.1.10:5000
+flutter build apk --dart-define=MES_API_ORIGIN=http://192.168.1.10:81
 ```
 
 - `POST /excess/pieces`: registra una pieza de exceso.
